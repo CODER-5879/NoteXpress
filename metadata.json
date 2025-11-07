@@ -1,0 +1,5 @@
+{
+  "name": "NoteXpress",
+  "description": "A clean and simple Note Sharing Web App designed for college students and teachers. Students can upload notes, teachers can review them, and admins can manage the platform. This is a frontend simulation of a full-stack application.",
+  "requestFramePermissions": []
+}
